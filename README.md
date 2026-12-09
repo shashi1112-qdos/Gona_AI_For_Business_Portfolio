@@ -1,7 +1,7 @@
 Applied AI Solutions for Business and Technology<br>
 Shaseendra Reddy Gona<br>
 Reflection section<br>
-<br>- What you learned across all modules</br>
+- What you learned across all modules<br>
   I started by reviewing basic machine learning concepts and then learned how to take a project from data preparation to model evaluation. The classification, support vector machine, decision tree, and neural network projects showed me how different models make predictions and how their settings affect performance. In the dimensionality reduction project, I used PCA to reduce the number of features and checked how that change affected training time and model performance. In the natural language processing project, I learned how to clean SMS messages and convert them into features a spam classifier could use.
   
 - Skills you developed (e.g., data preprocessing, model tuning, visualization)<br>
